@@ -394,7 +394,7 @@ app.get('/heapState', async (req, res) => {
 
 // Start the server
 app.listen(PORT, () => {
-    console.log(`\n🏥  Hospital ER Simulator running at http://localhost:${PORT}`);
+    console.log(`🚀 Backend running (PORT: ${PORT})`);
     console.log(`📋  API endpoints ready:`);
     console.log(`    POST   /signup`);
     console.log(`    POST   /login`);
