@@ -9,7 +9,7 @@ const mysql = require('mysql2');
 const pool = mysql.createPool({
     host:     'hopper.proxy.rlwy.net',   // MySQL server host
     user:     'root',        // Your MySQL username (change if different)
-    password: 'root',            // Your MySQL password (change to your password)
+    password: 'IpMBpCjLBqKhPPyyCCskBCxbihtpOpVw',            // Your MySQL password (change to your password)
     database: 'railway', // The database we created in schema.sql
     port:37790,
     waitForConnections: true,
